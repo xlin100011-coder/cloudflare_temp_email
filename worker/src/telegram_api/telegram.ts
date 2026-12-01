@@ -39,35 +39,35 @@ const getTgMessages = async (
 const COMMANDS = [
     {
         command: "start",
-        description: "开始使用 | Get started"
+        description: "Get started"
     },
     {
         command: "new",
-        description: "新建邮箱, /new <name>@<domain>, name[a-z0-9]有效, 为空随机生成, @domain可选 | Create address, /new <name>@<domain>, name[a-z0-9] valid, empty=random, @domain optional"
+        description: "新建邮箱,<name>@<lxmail.eu.cc>"
     },
     {
         command: "address",
-        description: "查看邮箱地址列表 | View address list"
+        description: "查看邮箱地址列表"
     },
     {
         command: "bind",
-        description: "绑定邮箱, /bind <邮箱地址凭证> | Bind address, /bind <credential>"
+        description: "绑定邮箱,<邮箱地址凭证>"
     },
     {
         command: "unbind",
-        description: "解绑邮箱, /unbind <邮箱地址> | Unbind address, /unbind <address>"
+        description: "解绑邮箱"
     },
     {
         command: "delete",
-        description: "删除邮箱, /delete <邮箱地址> | Delete address, /delete <address>"
+        description: "删除邮箱"
     },
     {
         command: "mails",
-        description: "查看邮件, /mails <邮箱地址>, 不输入地址默认第一个 | View mails, /mails <address>, default first if empty"
+        description: "查看邮件"
     },
     {
         command: "cleaninvalidaddress",
-        description: "清理无效地址 | Clean invalid addresses"
+        description: "清理无效地址"
     },
     {
         command: "lang",
