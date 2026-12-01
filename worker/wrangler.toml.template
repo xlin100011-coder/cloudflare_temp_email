@@ -192,7 +192,7 @@ database_id = "72a3399f-ddf4-447c-8843-953a5c3d1945"
 # kv config for send email verification code
 # [[kv_namespaces]]
 # binding = "KV"
-# id = "xxxx"
+# id = "e98403c22a794b7eac9d2f4506cf15fb"
 
 # ratelimit config for /api/new_address
 # [[unsafe.bindings]]
