@@ -44,7 +44,7 @@ const COMMANDS = [
     {
         command: "new",
         description: "新建邮箱,<name>@<domain>，name[a-z0-9]有效，为空随机生成，@domain可选 | create address，/new <name>@<domain>，name[a-z0-9] valid, empty=random, @domain optional"
-    },"
+    },
     {
         command: "address",
         description: "查看邮箱地址列表 | View address list"
@@ -52,7 +52,7 @@ const COMMANDS = [
     {
         command: "bind",
         description: "绑定邮箱, /bind <邮箱地址凭证> | Bind address, /bind <credential>"
-    },"
+    },
     {
         command: "unbind",
         description: "解绑邮箱, /unbind <邮箱地址> | Unbind address, /unbind <address>""
@@ -60,7 +60,7 @@ const COMMANDS = [
     {
         command: "delete",
         description: "删除邮箱, /delete <邮箱地址> | Delete address, /delete <address>"
-    },"
+    },
     {
         command: "mails",
         description: "查看邮件, /mails <邮箱地址>, 不输入地址默认第一个 | View mails, /mails <address>, default first if empty"
