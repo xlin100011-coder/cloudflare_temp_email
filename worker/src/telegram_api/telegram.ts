@@ -43,7 +43,7 @@ const COMMANDS = [
     },
     {
         command: "new",
-        description: "新建邮箱,<name>@<domain>，name[a-z0-9]有效，为空随机生成，@domain可选 | create address，/new <name>@<domain>，name[a-z0-9] valid, empty=random, @domain optional"
+        description: "新建邮箱, /new <name>@<domain>, name[a-z0-9]有效, 为空随机生成, @domain可选 | Create address, /new <name>@<domain>, name[a-z0-9] valid, empty=random, @domain optional"
     },
     {
         command: "address",
@@ -55,7 +55,7 @@ const COMMANDS = [
     },
     {
         command: "unbind",
-        description: "解绑邮箱, /unbind <邮箱地址> | Unbind address, /unbind <address>""
+        description: "解绑邮箱, /unbind <邮箱地址> | Unbind address, /unbind <address>"
     },
     {
         command: "delete",
